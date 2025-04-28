@@ -10,7 +10,7 @@
 ## 1. Project Overview
 
 - **Goal:** Build a simple mobile app using **one beginner-friendly API**.
-- **Framework:** React Native with Expo (recommended for beginners).
+- **Framework:** React Native with Expo.
 - **Focus:** Not a complicated app — **one API, but clean, fully working app**.
 - **Reflection:** Document your journey **every week**.
 
